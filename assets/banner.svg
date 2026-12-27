@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12082e"/><stop offset=".55" stop-color="#3b1d8f"/><stop offset="1" stop-color="#00796b"/></linearGradient></defs>
+<rect width="1200" height="320" rx="28" fill="url(#g)"/>
+<text x="600" y="118" text-anchor="middle" font-family="Arial,sans-serif" font-size="64" font-weight="800" fill="#ffffff">🧠 NEURON NOTEBOOK</text>
+<text x="600" y="178" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" fill="#d9d2ff">Code. Compute. Visualize. Collaborate.</text>
+<text x="600" y="252" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="800" fill="#f5c542">👑 BUILT BY VINAY 👑</text>
+</svg>

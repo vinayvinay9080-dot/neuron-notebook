@@ -1,0 +1,16 @@
+services:
+  backend:
+    build: .
+    environment:
+      JWT_SECRET: ${JWT_SECRET:-change-me-in-production}
+      CORS_ORIGINS: http://localhost:5173
+    ports: ["8000:8000"]
+    volumes: ["neuron-data:/app/uploads"]
+  frontend:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.frontend
+    ports: ["5173:80"]
+    depends_on: [backend]
+volumes:
+  neuron-data:

@@ -1,0 +1,17 @@
+# CI workflow template. GitHub blocks Muse's integration from writing
+# .github/workflows/*, so copy this file to .github/workflows/ci.yml
+# manually (or via your own git push) to activate GitHub Actions.
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: pip install -r requirements.txt pytest httpx
+      - run: python -m pytest tests -q
+      - run: npm --prefix frontend install && npm --prefix frontend run build
